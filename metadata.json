@@ -1,0 +1,6 @@
+{
+  "name": "Felsgriff",
+  "description": "Realistisches Sportkletter-Handyspiel am Fels mit 4 Joysticks, Drag-and-Drop-Steuerung, Grip-Physik, Ermüdung, Ausschütteln und verschiedenen Kletterrouten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
